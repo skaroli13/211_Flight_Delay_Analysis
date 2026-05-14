@@ -54,12 +54,13 @@ I implemented a **custom hash table** using **separate chaining**.
 - **Table size:** 1021 (prime number)
 
 ---
-
 ## Key Findings
 - **Late Aircraft** is the #1 delay cause in every season
 - **Summer** has the highest total delays (243M minutes)
 - **ORD Chicago in Summer** is the single worst airport+season combo
 - **Weather** is actually the 2nd smallest delay category
+- **Fall** is the least delayed season overall (132M minutes)
+- **171,666** rows of real data analyzed across **1,553** airport+season combinations
 
 ---
 
