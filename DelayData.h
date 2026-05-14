@@ -43,7 +43,8 @@ struct DelayData {
         if (late_aircraft_delay > maxVal) { maxVal = late_aircraft_delay; cause = "Late Aircraft"; }
         return cause;
     }
-
+// Prints a formatted summary of all delay fields for this airport+season combo
+// Includes total delay and dominant cause for easy analysis
     void print() const {
         std::cout << "Airport: " << airport << " | Season: " << season << "\n";
         std::cout << "  Carrier Delay:       " << carrier_delay       << " min\n";
